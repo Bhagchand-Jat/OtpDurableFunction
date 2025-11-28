@@ -1,0 +1,385 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\functions\\orchestrators\\otporchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\functions\\orchestrators\\otporchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\services\\logprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\services\\logprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\interfaces\\ilogprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\interfaces\\ilogprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\functions\\activities\\processlogactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\functions\\activities\\processlogactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\functions\\activities\\processotprecordactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\functions\\activities\\processotprecordactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\functions\\triggers\\otphttptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\functions\\triggers\\otphttptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\services\\otpprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\services\\otpprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\services\\environmentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\services\\environmentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\infrastructure\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\infrastructure\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\services\\inputprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\services\\inputprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\interfaces\\iinputprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\interfaces\\iinputprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\utilities\\jsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\utilities\\jsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\infrastructure\\dataverse\\dataverserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\infrastructure\\dataverse\\dataverserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\interfaces\\idataverserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\interfaces\\idataverserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\domain\\models\\processlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\domain\\models\\processlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\services\\lookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\application\\interfaces\\iprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\application\\interfaces\\iprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|c:\\users\\bhagchand.jat\\downloads\\otpdurablefunction\\src\\utilities\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|src\\OtpDurableFunction.csproj|solutionrelative:src\\utilities\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProcessOtpRecordActivity.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Activities\\ProcessOtpRecordActivity.cs",
+              "RelativeDocumentMoniker": "src\\Functions\\Activities\\ProcessOtpRecordActivity.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Activities\\ProcessOtpRecordActivity.cs",
+              "RelativeToolTip": "src\\Functions\\Activities\\ProcessOtpRecordActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:54:57.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OtpHttpTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Triggers\\OtpHttpTrigger.cs",
+              "RelativeDocumentMoniker": "src\\Functions\\Triggers\\OtpHttpTrigger.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Triggers\\OtpHttpTrigger.cs",
+              "RelativeToolTip": "src\\Functions\\Triggers\\OtpHttpTrigger.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:33:37.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\local.settings.json",
+              "RelativeDocumentMoniker": "src\\local.settings.json",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\local.settings.json",
+              "RelativeToolTip": "src\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T05:32:45.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OtpOrchestrator.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Orchestrators\\OtpOrchestrator.cs",
+              "RelativeDocumentMoniker": "src\\Functions\\Orchestrators\\OtpOrchestrator.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Orchestrators\\OtpOrchestrator.cs",
+              "RelativeToolTip": "src\\Functions\\Orchestrators\\OtpOrchestrator.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wBsAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:12:14.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OtpProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\OtpProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\OtpProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\OtpProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\OtpProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:06:32.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnvironmentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\EnvironmentValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\EnvironmentValidator.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\EnvironmentValidator.cs",
+              "RelativeToolTip": "src\\Application\\Services\\EnvironmentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:30:21.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IInputProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IInputProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\IInputProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IInputProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\IInputProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:31:31.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProcessLogActivity.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Activities\\ProcessLogActivity.cs",
+              "RelativeDocumentMoniker": "src\\Functions\\Activities\\ProcessLogActivity.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Functions\\Activities\\ProcessLogActivity.cs",
+              "RelativeToolTip": "src\\Functions\\Activities\\ProcessLogActivity.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwDAAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:23:12.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILogProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\ILogProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\ILogProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\ILogProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\ILogProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAC3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:56:35.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\LogProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\LogProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\LogProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\LogProcessingService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAD4vzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:11:00.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InputProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\InputProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\InputProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\InputProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\InputProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:38:12.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "host.json",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\host.json",
+              "RelativeDocumentMoniker": "src\\host.json",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\host.json",
+              "RelativeToolTip": "src\\host.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T05:51:56.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Program.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Program.cs",
+              "RelativeToolTip": "src\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:52:01.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Infrastructure\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Infrastructure\\ServiceRegistration.cs",
+              "RelativeToolTip": "src\\Infrastructure\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:52:24.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JsonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Utilities\\JsonConverter.cs",
+              "RelativeDocumentMoniker": "src\\Utilities\\JsonConverter.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Utilities\\JsonConverter.cs",
+              "RelativeToolTip": "src\\Utilities\\JsonConverter.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwFAAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:31:56.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IDataverseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IDataverseRepository.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\IDataverseRepository.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IDataverseRepository.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\IDataverseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:28:19.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DataverseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Infrastructure\\Dataverse\\DataverseRepository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Dataverse\\DataverseRepository.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Infrastructure\\Dataverse\\DataverseRepository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Dataverse\\DataverseRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:29:45.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LookupService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\LookupService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\LookupService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Services\\LookupService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\LookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:13:40.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProcessLogModel.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Domain\\Models\\ProcessLogModel.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Models\\ProcessLogModel.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Domain\\Models\\ProcessLogModel.cs",
+              "RelativeToolTip": "src\\Domain\\Models\\ProcessLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:24:09.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IProcessingService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Interfaces\\IProcessingService.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Application\\Interfaces\\IProcessingService.cs",
+              "RelativeToolTip": "src\\Application\\Interfaces\\IProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:06:10.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExcelHelper.cs",
+              "DocumentMoniker": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Utilities\\ExcelHelper.cs",
+              "RelativeDocumentMoniker": "src\\Utilities\\ExcelHelper.cs",
+              "ToolTip": "C:\\Users\\bhagchand.jat\\Downloads\\OtpDurableFunction\\src\\Utilities\\ExcelHelper.cs",
+              "RelativeToolTip": "src\\Utilities\\ExcelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:21:57.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
